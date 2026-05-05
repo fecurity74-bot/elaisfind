@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /profile.php
+Disallow: /auth_handler.php
+Disallow: /messages_handler.php
+Disallow: /api.php
+Disallow: /*?action=*
+
+Sitemap: /sitemap.php
